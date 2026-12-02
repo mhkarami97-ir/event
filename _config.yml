@@ -1,9 +1,10 @@
 # Site
 name: 'karam Travel'
-description: 'ایونت‌ها'
+description: 'ایونت‌ها و رویدادهای طبیعت‌گردی، کوهنوردی و برنامه‌های سفر گروهی محمد حسین کرمی'
+lang: fa
 logo: 'assets/images/my.jpg'
 favicon: 'assets/images/logo.png'
-baseurl: '/'
+baseurl: ''
 url: "https://event.mhkarami97.ir"
 avatar: 'assets/images/logo.png'
 #disqus: ''
